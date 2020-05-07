@@ -6,6 +6,4 @@ Welcome to the WIF3003-Game wiki!
 
 ## Development Tool
 
-## Progress
-
 ## Program Design
