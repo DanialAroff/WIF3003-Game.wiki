@@ -3,7 +3,7 @@ Welcome to the WIF3003-Game wiki!
 ## Team Member & Responsibility
 
 ## Project Planning
-k
+
 ## Development Tool
 
 ## Program Design
