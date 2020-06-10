@@ -18,9 +18,7 @@ Welcome to the WIF3003-Game wiki!
 
 4)	Kalaivani a/p Ramesh
 	[Programmer]
-- Draft out all the team member responsibilities that are assigned through group discussion
-- Code the first part of the program together with the other team member
-
+- Create generate input the number of threads by user
 
 ## Project Planning
 
@@ -34,3 +32,5 @@ Welcome to the WIF3003-Game wiki!
 ## Issues Encountered and Solution
 Issue : Variable initialized (x1,y1,x2,y2) not displaying value when running the program in Graph class. <br>
 Solution : Creating another constructor with different parameters to pass the value because the Graph class is called again in frame.add(new Graph()).
+Issue :Threads are not fully functionable yet
+Solution:Still working on it
