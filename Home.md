@@ -9,8 +9,7 @@ Welcome to the WIF3003-Game wiki!
 
 2)	Aliya Fatihah binti Mohamed Sidek
 	[Programmer]
-- Plan the flow of the program design 
-- Code the first part of the program together with the other team member
+- Program the necessary codes to plot points and create lines in the form of GUI 
 
 3)	Yeshwini Ramasamy
 	[Programmer]
