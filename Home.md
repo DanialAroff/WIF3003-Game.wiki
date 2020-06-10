@@ -32,5 +32,6 @@ Welcome to the WIF3003-Game wiki!
 ## Issues Encountered and Solution
 Issue : Variable initialized (x1,y1,x2,y2) not displaying value when running the program in Graph class. <br>
 Solution : Creating another constructor with different parameters to pass the value because the Graph class is called again in frame.add(new Graph()).
+
 Issue :Threads are not fully functionable yet
 Solution:Still working on it
