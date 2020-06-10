@@ -30,6 +30,8 @@ Welcome to the WIF3003-Game wiki!
 ## Program Design
 ![Flowchart](https://user-images.githubusercontent.com/52777962/82146535-9799e280-987d-11ea-9b79-01446a598e06.jpeg)
 
+- We used JFrame to create a graph to display the GUI results for the game
+
 ## Issues Encountered and Solution
-Issue : Variable passed from different class not displaying the value. <br>
-Solution : Haven't figured it out yet, still working on it.
+Issue : Variable initialized (x1,y1,x2,y2) not displaying value when running the program in Graph class. <br>
+Solution : Creating another constructor with different parameters to pass the value because the Graph class is called again in frame.add(new Graph()).
