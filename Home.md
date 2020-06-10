@@ -14,7 +14,7 @@ Welcome to the WIF3003-Game wiki!
 3)	Yeshwini Ramasamy
 	[Programmer]
 - Plan out the group project timeline 
-- Code the first part of the program together with the other team member
+- Codes the logging and smart thread pool
 
 4)	Kalaivani a/p Ramesh
 	[Programmer]
