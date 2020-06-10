@@ -31,5 +31,5 @@ Welcome to the WIF3003-Game wiki!
 ![Flowchart](https://user-images.githubusercontent.com/52777962/82146535-9799e280-987d-11ea-9b79-01446a598e06.jpeg)
 
 ## Issues Encountered and Solution
-Issue : Variable passed from different class not displaying the value.
+Issue : Variable passed from different class not displaying the value. <br>
 Solution : Haven't figured it out yet, still working on it.
