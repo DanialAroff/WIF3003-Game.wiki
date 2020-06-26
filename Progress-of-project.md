@@ -18,4 +18,4 @@ https://user-images.githubusercontent.com/34685390/85862384-44a83900-b7f4-11ea-8
 
 We able to fully finished work on the project and we have few classes that we created to wrap up the project such as DriverClass,GameClass,DrawLinesClass,MyTimerClass,PointClass and LineClass.We did face some issues but in the end we able to find solution for it by helping each and other on the code.
 
-https://user-images.githubusercontent.com/34685390/85862505-71f4e700-b7f4-11ea-82e9-156c09d5c61d.PNG
+https://github.com/YeshwiniR/Practice/issues/4#issue-646266086
