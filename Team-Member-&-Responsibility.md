@@ -1,23 +1,25 @@
 
 ## Team Member & Responsibility
 
-1)	Danial Harith bin Zulkhairi
-	[Team leader and Programmer] 
+1)	**Danial Harith bin Zulkhairi**
+	**[Team leader and Main Programmer] **
 - Initiate group formation and project flow
-- Code the first part of the program together with the other team member
+- One of the main programmer in the group 
+- Work on GameClass for generatepoints(),DrawLinesClass ,MyTimerClass and PointClass
 
-2)	Aliya Fatihah binti Mohamed Sidek
-	[Programmer]
-- Program the necessary codes to plot points and create lines in the form of GUI 
+2)	**Aliya Fatihah binti Mohamed Sidek**
+	**[Main Programmer]**
+-One of the main programmer in the group
+-Work on DriverClass for multithreading and GameClass for getPoints()
 
-3)	Yeshwini Ramasamy
-	[Programmer]
-- Plan out the group project timeline 
-- Codes the logging and smart thread pool
+3)	**Yeshwini Ramasamy**
+	**[Programmer and Tester]**
+- Work on DrawLinesClass for generateColor() and Line class
+- Tested the project after everyone programme it
 
-4)	Kalaivani a/p Ramesh
-	[Programmer]
-- Create generate input the number of threads by user
-- Create generate XY graph 
+4)	**Kalaivani a/p Ramesh**
+	**[Programmer and Tester]**
+- Work on DrawLines class and DriverClass for user input
+- Tested the project after everyone programme it
 - Update the progress of project in wiki 
 
