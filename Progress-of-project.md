@@ -14,4 +14,4 @@ We created a Graph class to plot the points generated but it still doesn't work 
 
 **26/06/2020**
 
-we able to fully finished work on the project and we have few classes that we created to wrap up the project such as DriverClass,GameClass,DrawLinesClass,MyTimerClass,PointClass and LineClass.We did face some issues but in the end we able to find solution for it by helping each and other on the code.
+We able to fully finished work on the project and we have few classes that we created to wrap up the project such as DriverClass,GameClass,DrawLinesClass,MyTimerClass,PointClass and LineClass.We did face some issues but in the end we able to find solution for it by helping each and other on the code.
