@@ -12,10 +12,12 @@ _Photo generated from an extension in Visual Studio Code_
 
 We created a Graph class to plot the points generated but it still doesn't work completely. Currently we are doing the "line connecting" between those points. Also, we did create a timer to stop the program after a certain amount time has passed.
 
-
+![](https://user-images.githubusercontent.com/34685390/85865242-2c3a1d80-b7f8-11ea-8fd6-058e62557eea.PNG)
 
 **26/06/2020**
 
 We able to fully finished work on the project and we have few classes that we created to wrap up the project such as DriverClass,GameClass,DrawLinesClass,MyTimerClass,PointClass and LineClass.We did face some issues but in the end we able to find solution for it by helping each and other on the code.
 
-![](https://user-images.githubusercontent.com/34685390/85862505-71f4e700-b7f4-11ea-82e9-156c09d5c61d.PNG)
+![](https://user-images.githubusercontent.com/34685390/85865136-03b22380-b7f8-11ea-92c8-b29ec4238027.PNG)
+
+![](https://user-images.githubusercontent.com/34685390/85865259-322ffe80-b7f8-11ea-85ed-5739bd73f89a.PNG)
