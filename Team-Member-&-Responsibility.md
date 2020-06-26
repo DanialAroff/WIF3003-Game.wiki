@@ -11,6 +11,7 @@
 	**[Main Programmer]**
 - One of the main programmer in the group
 - Work on DriverClass for multithreading and GameClass for getPoints()
+- Update issue faced and solution in wiki
 
 3)	**Yeshwini Ramasamy**
 	**[Programmer and Tester]**
