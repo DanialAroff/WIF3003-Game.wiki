@@ -1,1 +1,1 @@
-![](https://ibb.co/jkHZYjf)
+![](https://github.com/YeshwiniR/Practice/issues/2#issue-64616819)
