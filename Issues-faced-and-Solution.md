@@ -6,10 +6,6 @@
 **Solution:** Used executorService to stop the thread<br>
 **Issue:** Timer doesn't run concurrently with the thread <br>
 **Solution:** Use the same threadpool for thread and timer<br>
-**Issue:** <br>
-**Solution:** <br>
-**Issue:** <br>
-**Solution:** <br>
 
 
 
