@@ -16,6 +16,7 @@
 3)	**Yeshwini Ramasamy**
 	**[Programmer and Tester]**
 - Work on DrawLinesClass for generateColor() and Line class
+- Work in multithreading
 - Tested the project after everyone programme it
 
 4)	**Kalaivani a/p Ramesh**
