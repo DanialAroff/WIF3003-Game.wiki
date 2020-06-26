@@ -9,8 +9,8 @@
 
 2)	**Aliya Fatihah binti Mohamed Sidek**
 	**[Main Programmer]**
--One of the main programmer in the group
--Work on DriverClass for multithreading and GameClass for getPoints()
+- One of the main programmer in the group
+- Work on DriverClass for multithreading and GameClass for getPoints()
 
 3)	**Yeshwini Ramasamy**
 	**[Programmer and Tester]**
