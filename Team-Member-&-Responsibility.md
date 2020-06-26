@@ -2,7 +2,7 @@
 ## Team Member & Responsibility
 
 1)	**Danial Harith bin Zulkhairi**
-       ** [Team leader and Main Programmer]**
+       **[Team leader and Main Programmer]**
 - Initiate group formation and project flow
 - One of the main programmer in the group 
 - Work on GameClass for generatepoints(),DrawLinesClass ,MyTimerClass and PointClass
