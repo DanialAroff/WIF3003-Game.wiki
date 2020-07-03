@@ -15,7 +15,7 @@ We created a Graph class that accepts coordinates as a parameter and plot the co
 We have implemented threads into the program using Runnable in the Thread class that is called in main of Driver class. The thread's run method consists of a getPoints method which assigns two points to the thread for the edge creation part which is still in progress. 
 
 **26/06/2020**
-The program has completed its development. We are able to finish working on the project. Some changes have been made such as replacing the Runnable thread to Executor Service in order to implement the timer thread in the same pool. Recreating the graph class by implementing the existing JFreeChart line chart but manipulating it to do what is required. Multiple tests have been conducted and so far the program works even for larger inputs. We did face some issues but in the end we are able to find solution for it by helping each other on the code.
+The program has completed its development. We are able to finish working on the project. Some changes have been made such as replacing the Runnable thread to Executor Service in order to implement the timer thread in the same pool. Recreating the graph class by implementing the existing JFreeChart line chart (DrawLines class) but manipulating it to do what is required. Multiple tests have been conducted and so far the program works even for larger inputs. We did face some issues but in the end we are able to find solution for it by helping each other on the code.
 
 ![](https://user-images.githubusercontent.com/34685390/85865136-03b22380-b7f8-11ea-92c8-b29ec4238027.PNG)
 <br>These are the classes that we have created
