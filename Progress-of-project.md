@@ -2,15 +2,14 @@
 
 **19/05/2020**
 
-As for now, we have already assigned roles for each of us. We have analyse the requirements for this project and we did a flow chart to visualize the flow. 
-Currently, the program has a function to generate list of non-duplicate floats. The points are created from this list. 
+As for now, we have already assigned roles for each of us. We have analyse the requirements for this project and we did a flow chart to visualize the flow. Currently, the program has a Game class that contains a function to generate a list of random non-duplicate floats. A Driver class was also created to accept user inputs for the values n,m and t which includes exception handling for each value to accept only valid integers.
 
 [[https://github.com/DanialAroff/WIF3003-Game/blob/master/code%20001.png]]
 _Photo generated from an extension in Visual Studio Code_
 
 **9/06/2020**
 
-We created a Graph class to plot the points generated but it still doesn't work completely. Currently we are doing the "line connecting" between those points. Also, we did create a timer to stop the program after a certain amount time has passed.
+We created a Graph class that accepts coordinates as a parameter and plot the coordinates and the line between them. The graph was created using JFreeChart but encounter some problems and the GUI is not satisfactory. An alternative solution is still in the process of brainstorming. A timer class that uses TimerTask has been created to stop the program after a certain amount time has passed.
 
 **26/06/2020**
 
