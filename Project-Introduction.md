@@ -9,3 +9,10 @@ We agreed to use Waterfall diagram methodology on working in this project as it 
 ![wa](https://user-images.githubusercontent.com/53017395/86470509-28fddf00-bd6e-11ea-9ab1-dd88663546f4.PNG)
 
 Diagram above shows the Waterfall Diagram
+
+**Project Objective**
+***
+To build a game using concurrent programming skills and technique
+
+
+
