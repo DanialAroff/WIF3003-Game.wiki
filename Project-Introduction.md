@@ -7,4 +7,5 @@ This site will be our official development platform for our project.Our project 
 We agreed to use Waterfall diagram methodology on working in this project as it is relatively small assignment project and it is easier to implement.There will 5 phases of waterfall diagram used in this project. 
 
 ![wa](https://user-images.githubusercontent.com/53017395/86470509-28fddf00-bd6e-11ea-9ab1-dd88663546f4.PNG)
+
 Diagram above shows the Waterfall Diagram
