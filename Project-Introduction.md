@@ -22,7 +22,7 @@ To build a game using concurrent programming skills and technique
 2. Report the progress of project gradually.<br>
 3. Produce video presenting program flow.
 
-Requirements
+**Requirements**
 1. The game must accept 3 inputs from the user which are n(number of points),t(number of thread) and m(maximum time for game).
 2. The game must run the game thread concurrently.
 3. The points must be generated on the grid 1000*1000.
