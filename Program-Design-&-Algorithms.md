@@ -14,7 +14,7 @@
 
 **State Diagram**
 
-**Class Diargram**
+**Class Diagram**
 
 **Flowchart**
 
