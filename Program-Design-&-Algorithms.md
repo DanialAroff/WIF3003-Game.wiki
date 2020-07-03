@@ -10,6 +10,8 @@
 ***
 **Activity Diagram**
 
+![Capture 4](https://user-images.githubusercontent.com/53017395/86478041-3621ca80-bd7c-11ea-94a1-b6053e9b1023.PNG)
+
 **State Diagram**
 
 **Class Diargram**
