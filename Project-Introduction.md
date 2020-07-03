@@ -1,6 +1,6 @@
 **Introduction**
 ***
-This site will be our official development platform for our project.Our project is about building a simple game using multi threading. All the progress and implementation of algorithm of group members will be updated in this site.This GitHub project was created after grouping of members on 9 May 2020.The project will be mainly focusing on concurrent programming using Java.All the members will be contributing to this project by working together to build the game.
+This site will be our official development platform for our project.Our project is about building a simple game using multithreading. All the progress and implementation of algorithm by the group members will be updated in this site.This GitHub project was created after grouping of members on 8th May 2020.The project will be mainly focusing on concurrent programming using Java. All the members will be contributing to this project by working together to build the game.
 
 **Project Initiation**
 ***
