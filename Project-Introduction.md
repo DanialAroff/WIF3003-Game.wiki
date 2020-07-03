@@ -29,8 +29,8 @@ Requirements
 4. Thread will fail after 20 attempts.
 5. The point can only be used by a edge.
 6. Number of edges each thread successfully created should be display on grid.
+7. Project should be developed using concurrent programming techniques
 
-Project should be developed using concurrent programming techniques
 **Project Timeliness**
 ***
 ![Gantt Chart-1](https://user-images.githubusercontent.com/34685390/82472200-62e68f00-9afa-11ea-9fb5-5fa1e0e94519.jpg)
