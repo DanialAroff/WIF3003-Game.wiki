@@ -13,11 +13,11 @@
 ![Capture 4](https://user-images.githubusercontent.com/53017395/86478041-3621ca80-bd7c-11ea-94a1-b6053e9b1023.PNG)
 
 **State Diagram**
-
-*Timer class*
+***
+**Timer class**
 ![Timer](https://user-images.githubusercontent.com/32658241/86525046-6e2c2900-beb4-11ea-9012-6b326b4e1a5e.png)
 
-*Point class*
+**Point class**
 ![Point](https://user-images.githubusercontent.com/32658241/86525060-92880580-beb4-11ea-861a-5038caffba24.png)
 
 
