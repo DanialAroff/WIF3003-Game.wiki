@@ -10,10 +10,13 @@
 ***
 **Activity Diagram**
 
+***
+
 ![Capture 4](https://user-images.githubusercontent.com/53017395/86478041-3621ca80-bd7c-11ea-94a1-b6053e9b1023.PNG)
 
 **State Diagram**
 ***
+
 **Timer class**
 
 ![Timer](https://user-images.githubusercontent.com/32658241/86525046-6e2c2900-beb4-11ea-9012-6b326b4e1a5e.png)
@@ -24,8 +27,12 @@
 
 
 **Class Diagram**
+***
+
 
 **Flowchart**
+***
+
 
 ![](https://user-images.githubusercontent.com/34685390/85848052-123e1200-b7db-11ea-8b48-f54e35145190.jpeg)
 
