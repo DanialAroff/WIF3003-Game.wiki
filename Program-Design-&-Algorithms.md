@@ -28,7 +28,8 @@
 
 **Class Diagram**
 ***
-![](https://user-images.githubusercontent.com/34685390/86533182-ca696a00-bf01-11ea-86d7-46b49c4c7a63.png)
+
+![](https://user-images.githubusercontent.com/34685390/86533219-16b4aa00-bf02-11ea-8159-68897bcf6845.png)
 
 **Flowchart**
 ***
